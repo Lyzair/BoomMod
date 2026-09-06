@@ -21,7 +21,7 @@ internal static class Evaluator
   {
     if (cause is null) { return false; }
 
-    var def = (cause as Hediff_MissingPart)?.lastInjury ?? cause.def;
+    var def = (cause as Hediff_MissingPart)?.lastInjury?.def ?? cause.def;
 
     if (!pawn.HasAttachment(ThingDefOf.Fire) && !IsExplosive(def)) { return false; }
 
